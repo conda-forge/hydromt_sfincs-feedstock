@@ -1,6 +1,5 @@
 {% set name = "hydromt_sfincs" %}
 {% set version = "2.0.0" %}
-{% set python_min = "3.11" %}
 
 package:
   name: {{ name|lower }}
