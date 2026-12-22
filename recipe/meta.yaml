@@ -1,13 +1,13 @@
 {% set name = "hydromt_sfincs" %}
-{% set version = "2.0.0" %}
+{% set version = "2.0.1" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/hydromt_sfincs-{{ version }}.tar.gz
-  sha256: 5a56751e0fc0dcb0e541334968efc5694f21884d988203d9135802701fce5b68
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/hydromt_sfincs-{{ version }}.tar.gz
+  sha256: f32666d6ec04e0e0a1e1a664ee279dc5277f655734055ba7d219ae6a218aed57
 
 build:
   noarch: python
